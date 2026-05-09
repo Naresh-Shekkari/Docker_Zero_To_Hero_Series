@@ -4,7 +4,7 @@ Here is a professional, beginner-friendly tutorial formatted for a GitHub README
 
 # 🐳 Docker & Containers: Beginner's Tutorial and Notes
 
-Welcome to the foundational guide on Containers and Docker! This tutorial is based on Day 23 of the Complete DevOps Course. It is designed to introduce beginners to the core concepts of containerization, system architecture, and modern deployment strategies without overwhelming you with complex coding.
+Welcome to the foundational guide on Containers and Docker! It is designed to introduce beginners to the core concepts of containerization, system architecture, and modern deployment strategies without overwhelming you with complex coding.
 
 ## 📑 Table of Contents
 1. [What are Containers?](#-what-are-containers)
